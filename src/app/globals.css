@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --color-cream: #FAF7F2;
+  --color-linen: #F2ECE1;
+  --color-ink: #1C2430;
+  --color-muted: #526071;
+  --color-terracotta: #B84A27;
+  --color-terracotta-dark: #93381B;
+  --color-sage: #2F6B55;
+  --color-sage-light: #E8F2EE;
+  --color-honey: #D99B26;
+}
+
+html {
+  background-color: #FAF7F2;
+  color: #1C2430;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FAF7F2;
+  color: #1C2430;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.015em;
+}
+
+.reveal-up {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.article-prose p {
+  line-height: 1.78;
+  color: #2A3441;
+}
+
+.article-prose h2 {
+  scroll-margin-top: 96px;
+}
+
+.article-prose h3 {
+  scroll-margin-top: 96px;
+}
+
+.reading-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #B84A27 0%, #D99B26 55%, #2F6B55 100%);
+  z-index: 60;
+  transition: width 80ms linear;
+}

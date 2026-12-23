@@ -43,8 +43,7 @@ export default function AffiliateDisclosurePage() {
           <p className="mt-4 text-[15px]">
             When you click an Amazon link on {SITE_NAME} and make a qualifying purchase, we may
             receive a small commission at <strong>no additional cost to you</strong>. All outbound
-            affiliate links are clearly marked with <code>rel=&quot;nofollow sponsored&quot;</code>{" "}
-            attributes in compliance with Google Search Essentials and FTC disclosure guidelines.
+            affiliate links are clearly disclosed in compliance with FTC disclosure guidelines.
           </p>
           <p className="mt-4 text-[15px]">
             Affiliate commissions fund our free Yarn Substitution Calculator, technical yardage

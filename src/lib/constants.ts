@@ -4,7 +4,7 @@ export const SITE_URL = "https://yarnprojectbudget.com";
 export const SITE_TAGLINE =
   "Yarn Substitution, Whole-Skein Conversion & Project Cost Calculator";
 
-export const OWNER_NAME = "CARLOS LINGAN BORJA";
+export const OWNER_NAME = "CARLOS EDEN LINGAN BORJA";
 export const OWNER_LOCATION = "Lima, Peru";
 export const OWNER_EMAIL = "info@charlielingan.com";
 

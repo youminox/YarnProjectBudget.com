@@ -50,6 +50,7 @@ const coreEntries = [
   { loc: `${SITE_URL}/privacy-policy/`, freq: "yearly", priority: "0.3" },
   { loc: `${SITE_URL}/terms-of-service/`, freq: "yearly", priority: "0.3" },
   { loc: `${SITE_URL}/legal-notice/`, freq: "yearly", priority: "0.3" },
+  { loc: `${SITE_URL}/carlos-eden-lingan-borja/`, freq: "monthly", priority: "0.6" },
   ...CLUSTERS.map((c) => ({ loc: `${SITE_URL}/${c}/`, freq: "weekly", priority: "0.85" })),
 ];
 fs.writeFileSync(path.join(SITEMAPS_DIR, "core.xml"), renderUrlset(coreEntries), "utf8");
